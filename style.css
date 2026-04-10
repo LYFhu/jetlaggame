@@ -1,0 +1,105 @@
+/* General reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Main container */
+.container {
+    text-align: center;
+    background: #111827;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.6);
+    width: 350px;
+}
+
+/* Title */
+h1 {
+    margin-bottom: 20px;
+}
+
+/* Cities */
+.cities {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+/* Time offset number */
+#time_offset {
+    font-size: 48px;
+    margin: 20px 0;
+    color: #38bdf8;
+}
+
+/* Slider */
+#slider {
+    width: 100%;
+    margin: 20px 0;
+    -webkit-appearance: none;
+    height: 8px;
+    background: #334155;
+    border-radius: 5px;
+    outline: none;
+}
+
+/* Slider thumb */
+#slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #38bdf8;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* Buttons container */
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* Buttons style */
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #1e293b;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* Hover effect */
+button:hover {
+    background: #38bdf8;
+    color: black;
+    transform: scale(1.05);
+}
+
+/* Submit button special */
+#submit {
+    width: 100%;
+    background: #22c55e;
+    margin-bottom: 15px;
+}
+
+#submit:hover {
+    background: #4ade80;
+}
+
+/* Score */
+#score {
+    margin-top: 10px;
+    color: #facc15;
+}
